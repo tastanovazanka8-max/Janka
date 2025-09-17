@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Store - Официальные продукты Apple</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-900">🍎 Apple Store</div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#iphone" class="text-gray-700 hover:text-blue-600 transition-colors">iPhone</a>
+                    <a href="#macbook" class="text-gray-700 hover:text-blue-600 transition-colors">MacBook</a>
+                    <a href="#imac" class="text-gray-700 hover:text-blue-600 transition-colors">iMac</a>
+                    <a href="#ipad" class="text-gray-700 hover:text-blue-600 transition-colors">iPad</a>
+                    <a href="#watch" class="text-gray-700 hover:text-blue-600 transition-colors">Apple Watch</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Контакты</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        🛒 Корзина (0)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold mb-6">Добро пожаловать в Apple Store</h1>
+            <p class="text-xl mb-8 opacity-90">Официальные продукты Apple с гарантией качества</p>
+            <button onclick="scrollToProducts()" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                Посмотреть товары
+            </button>
+        </div>
+    </section>
+
+    <!-- iPhone Section -->
+    <section id="iphone" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">📱 iPhone</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPhone 16 Pro Max</h3>
+                    <p class="text-gray-600 mb-4">1TB, Titanium Natural</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">159 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 25 шт</p>
+                    <button onclick="addToCart('iPhone 16 Pro Max', 159990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+                
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPhone 16 Pro</h3>
+                    <p class="text-gray-600 mb-4">512GB, Deep Purple</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">139 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 32 шт</p>
+                    <button onclick="addToCart('iPhone 16 Pro', 139990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPhone 16</h3>
+                    <p class="text-gray-600 mb-4">256GB, Pink</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">99 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 45 шт</p>
+                    <button onclick="addToCart('iPhone 16', 99990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPhone 15</h3>
+                    <p class="text-gray-600 mb-4">128GB, Blue</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">79 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 38 шт</p>
+                    <button onclick="addToCart('iPhone 15', 79990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MacBook Section -->
+    <section id="macbook" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">💻 MacBook</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-semibold mb-2">MacBook Pro 16"</h3>
+                    <p class="text-gray-600 mb-4">M3 Max, 1TB SSD</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">399 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 22 шт</p>
+                    <button onclick="addToCart('MacBook Pro 16', 399990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-semibold mb-2">MacBook Air 15"</h3>
+                    <p class="text-gray-600 mb-4">M3, 512GB SSD</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">179 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 28 шт</p>
+                    <button onclick="addToCart('MacBook Air 15', 179990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-semibold mb-2">MacBook Air 13"</h3>
+                    <p class="text-gray-600 mb-4">M3, 256GB SSD</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">139 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 35 шт</p>
+                    <button onclick="addToCart('MacBook Air 13', 139990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- iMac Section -->
+    <section id="imac" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">🖥️ iMac</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">🖥️</div>
+                    <h3 class="text-xl font-semibold mb-2">iMac 24" M3</h3>
+                    <p class="text-gray-600 mb-4">8-core GPU, 512GB</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">199 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 24 шт</p>
+                    <button onclick="addToCart('iMac 24 M3', 199990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">🖥️</div>
+                    <h3 class="text-xl font-semibold mb-2">Mac Studio</h3>
+                    <p class="text-gray-600 mb-4">M2 Ultra, 1TB SSD</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">499 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 21 шт</p>
+                    <button onclick="addToCart('Mac Studio', 499990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">🖥️</div>
+                    <h3 class="text-xl font-semibold mb-2">Mac Pro</h3>
+                    <p class="text-gray-600 mb-4">M2 Ultra, 2TB SSD</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">899 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 23 шт</p>
+                    <button onclick="addToCart('Mac Pro', 899990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- iPad Section -->
+    <section id="ipad" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">📱 iPad</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPad Pro 12.9"</h3>
+                    <p class="text-gray-600 mb-4">M2, 1TB, Wi-Fi</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">149 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 26 шт</p>
+                    <button onclick="addToCart('iPad Pro 12.9', 149990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPad Air</h3>
+                    <p class="text-gray-600 mb-4">M1, 256GB, Wi-Fi</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">79 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 31 шт</p>
+                    <button onclick="addToCart('iPad Air', 79990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPad</h3>
+                    <p class="text-gray-600 mb-4">10.9", 64GB, Wi-Fi</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">44 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 42 шт</p>
+                    <button onclick="addToCart('iPad', 44990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-white rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-2">iPad mini</h3>
+                    <p class="text-gray-600 mb-4">A15, 256GB, Wi-Fi</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">64 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 29 шт</p>
+                    <button onclick="addToCart('iPad mini', 64990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apple Watch Section -->
+    <section id="watch" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">⌚ Apple Watch</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">⌚</div>
+                    <h3 class="text-xl font-semibold mb-2">Apple Watch Ultra 2</h3>
+                    <p class="text-gray-600 mb-4">49mm, Titanium</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">99 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 27 шт</p>
+                    <button onclick="addToCart('Apple Watch Ultra 2', 99990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">⌚</div>
+                    <h3 class="text-xl font-semibold mb-2">Apple Watch Series 9</h3>
+                    <p class="text-gray-600 mb-4">45mm, GPS + Cellular</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">54 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 33 шт</p>
+                    <button onclick="addToCart('Apple Watch Series 9', 54990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">⌚</div>
+                    <h3 class="text-xl font-semibold mb-2">Apple Watch SE</h3>
+                    <p class="text-gray-600 mb-4">44mm, GPS</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">34 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 39 шт</p>
+                    <button onclick="addToCart('Apple Watch SE', 34990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+
+                <div class="product-card bg-gray-50 rounded-xl p-6 text-center">
+                    <div class="text-6xl mb-4">⌚</div>
+                    <h3 class="text-xl font-semibold mb-2">Apple Watch Series 8</h3>
+                    <p class="text-gray-600 mb-4">41mm, GPS</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">44 990 ₽</p>
+                    <p class="text-sm text-green-600 mb-4">✅ В наличии: 36 шт</p>
+                    <button onclick="addToCart('Apple Watch Series 8', 44990)" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Купить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">📍 Наши контакты</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-800 rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-4">🏪</div>
+                    <h3 class="text-xl font-semibold mb-4">Магазин на Тверской</h3>
+                    <p class="text-gray-300 mb-2">📍 г. Москва, ул. Тверская, д. 15</p>
+                    <p class="text-gray-300 mb-2">📞 +7 (495) 123-45-67</p>
+                    <p class="text-gray-300">🕒 Пн-Вс: 10:00-22:00</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-4">🏪</div>
+                    <h3 class="text-xl font-semibold mb-4">Магазин в ТЦ Европейский</h3>
+                    <p class="text-gray-300 mb-2">📍 г. Москва, пл. Киевского Вокзала, д. 2</p>
+                    <p class="text-gray-300 mb-2">📞 +7 (495) 234-56-78</p>
+                    <p class="text-gray-300">🕒 Пн-Вс: 10:00-23:00</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-4">🏪</div>
+                    <h3 class="text-xl font-semibold mb-4">Магазин на Арбате</h3>
+                    <p class="text-gray-300 mb-2">📍 г. Москва, ул. Новый Арбат, д. 8</p>
+                    <p class="text-gray-300 mb-2">📞 +7 (495) 345-67-89</p>
+                    <p class="text-gray-300">🕒 Пн-Вс: 09:00-21:00</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <h3 class="text-2xl font-semibold mb-6">Дополнительные контакты</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gray-800 rounded-lg p-4">
+                        <p class="text-lg mb-2">📞 Горячая линия: <span class="text-blue-400">8-800-555-35-35</span></p>
+                        <p class="text-gray-300">Бесплатно по России, круглосуточно</p>
+                    </div>
+                    <div class="bg-gray-800 rounded-lg p-4">
+                        <p class="text-lg mb-2">📧 Email: <span class="text-blue-400">info@applestore.ru</span></p>
+                        <p class="text-gray-300">Ответим в течение 24 часов</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400">© 2024 Apple Store. Все права защищены. Официальный дилер Apple в России.</p>
+            <p class="text-gray-400 mt-2">Гарантия на все товары • Быстрая доставка • Техподдержка 24/7</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-2xl font-bold mb-4">Товар добавлен в корзину! 🎉</h3>
+            <p id="cartMessage" class="text-gray-600 mb-6"></p>
+            <div class="flex space-x-4">
+                <button onclick="closeCart()" class="flex-1 bg-gray-200 text-gray-800 py-2 rounded-lg hover:bg-gray-300 transition-colors">
+                    Продолжить покупки
+                </button>
+                <button onclick="goToCheckout()" class="flex-1 bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                    Оформить заказ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let cartCount = 0;
+        let cartTotal = 0;
+
+        function scrollToProducts() {
+            document.getElementById('iphone').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function addToCart(productName, price) {
+            cartCount++;
+            cartTotal += price;
+            
+            // Update cart button
+            const cartButton = document.querySelector('button:has-text("🛒")') || document.querySelector('button');
+            if (cartButton && cartButton.textContent.includes('🛒')) {
+                cartButton.textContent = `🛒 Корзина (${cartCount})`;
+            }
+            
+            // Show modal
+            const modal = document.getElementById('cartModal');
+            const message = document.getElementById('cartMessage');
+            message.textContent = `${productName} добавлен в корзину за ${price.toLocaleString()} ₽`;
+            modal.classList.remove('hidden');
+            
+            // Add animation
+            setTimeout(() => {
+                modal.querySelector('.bg-white').style.transform = 'scale(1.05)';
+                setTimeout(() => {
+                    modal.querySelector('.bg-white').style.transform = 'scale(1)';
+                }, 150);
+            }, 50);
+        }
+
+        function closeCart() {
+            document.getElementById('cartModal').classList.add('hidden');
+        }
+
+        function goToCheckout() {
+            alert(`Переходим к оформлению заказа!\n\nВ корзине: ${cartCount} товар(ов)\nСумма: ${cartTotal.toLocaleString()} ₽\n\nСвяжитесь с нами по телефону +7 (495) 123-45-67 для завершения покупки.`);
+            closeCart();
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Close modal when clicking outside
+        document.getElementById('cartModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeCart();
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'980533cd668b8b93',t:'MTc1ODA3NjQ0My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
